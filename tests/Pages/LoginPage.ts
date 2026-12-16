@@ -22,7 +22,7 @@ export class LoginPage {
   async open() {
     await this.page.goto('');
   }
-  
+
 
   //Hago el log in y utilizo la data almacenada en el archivo data.ts para hacer el log in con el usuario y contraseña correctos
   async login(username: string, password: string) {
